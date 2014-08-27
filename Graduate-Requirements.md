@@ -2,16 +2,16 @@
 
 ***
 
-Welcome to Team WPI-CMU. DARPA Robotics Challenge is an exciting opportunity to test your robotics skill and engineering endeavors. We welcome committed hardworking students to share their experience with us. In this article, I have tried to capture the basic knowledge that a is needed for committed student to quickly start contributing to Team WPI-CMU. The suggestions and tutorials are intended to make the learning curve faster but if you find yourself familiar with the topics, I would advise reviewing it before skipping it.
+Welcome to Team WPI-CMU. The DARPA Robotics Challenge is an exciting opportunity to test your robotics skills and engineering endeavors. We welcome committed hardworking students to share their experience with us. In this article, I have tried to capture the basic knowledge that is needed for committed students to quickly start contributing to Team WPI-CMU. The suggestions and tutorials are intended to make the learning curve faster but if you find yourself familiar with the topics, I would advise reviewing it before skipping it.
 
 # Algorithm Development:
 
 ***
 
-At WPI, we do very little hardware development and leave the exciting problems associated with it to the Boston Dynamics Folks. On the other hand we have the arduous task of giving intelligence to this hardware through our algorithms.
+Team WPI-CMU uses a Boston Dynamics Inc. Atlas robot.  Our team does very little hardware development; we leave the exciting problems associated with that to the Boston Dynamics folks. On the other hand, we have the arduous task of giving intelligence to this hardware through our algorithms.
 
 ## Basics:
-We use <b>Ubuntu 12.04</b>, hence basic familiarity with Ubuntu will definitely come in handy. C++ is the preferred programming language but Matlab, python, C and any other interesting language can be used if you have an easy way to integrate with the ROS ecosystem.
+We use <b>Ubuntu 12.04</b>, hence basic familiarity with Ubuntu will definitely come in handy. C++ is the preferred programming language but Matlab, Python, C, and any other interesting language can be used if you have an easy way to integrate with the ROS ecosystem.
 
 ## Core:
 The development of the core capabilities of the robot have been divided into four fronts at WPI - Perception, Manipulation, Mobility, Interfaces. Based on your interest, you will find yourself familiar with one of the packages listed here.
