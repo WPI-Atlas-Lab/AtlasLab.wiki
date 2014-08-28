@@ -20,6 +20,9 @@ useful terminal commands
 * drchome     //brings you to workspace  
 * drceclipse   //setup to use eclipse. Run after making big changes to library/workspace
 * drcmake      //build files 
+* roslaunch wrecs_simulator_launch drc_practice_task_1.launch // launch simulator to test code 
+* roslaunch wrecs_bringup offline.launch // launch gui, done after simulator is launched 
+* rosrun rviz rviz // run rviz 
 ```
 Useful [git commands ](https://github.com/WPI-Atlas-Lab/drc/wiki/GitHub) 
 * Create new branch from master.
