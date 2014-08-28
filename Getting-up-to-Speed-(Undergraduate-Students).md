@@ -17,7 +17,7 @@ sudo chmod +x workspace_setup.bash
 
 useful terminal commands
 ```
-* drchome     //brings you to workspace  
+* drchome     //brings you to workspace, cannot use git commands unless in workspace  
 * drceclipse   //setup to use eclipse. Run after making big changes to library/workspace
 * drcmake      //build files 
 * roslaunch wrecs_simulator_launch drc_practice_task_1.launch // launch simulator to test code 
