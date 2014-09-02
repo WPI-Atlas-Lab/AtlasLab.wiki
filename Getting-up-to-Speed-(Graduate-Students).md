@@ -16,7 +16,7 @@ We use <b>Ubuntu 12.04</b>, hence basic familiarity with Ubuntu will definitely 
 ## Core:
 The development of the core capabilities of the robot have been divided into four fronts at WPI - Perception, Manipulation, Mobility, Interfaces. Based on your interest, you will find yourself familiar with one of the packages listed here.
 
-* [ROS](http://www.ros.org/) - It is highly recommended that you complete the basic and the intermediate tutorials. The following tutorial is a must:
+* [ROS](http://www.ros.org/) - It is highly recommended that you complete the basic and the intermediate tutorials here(http://wiki.ros.org/ROS/Tutorials). The following tutorial is a must:
   * [Publisher & Subscriber](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29)
   * [Service & Client](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28c%2B%2B%29)
   * [Rosbag](http://wiki.ros.org/ROS/Tutorials/Recording%20and%20playing%20back%20data)
