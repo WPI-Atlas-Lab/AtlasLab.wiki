@@ -73,6 +73,7 @@ If you find yourself excited about this opportunity, and find yourself having al
 * [Optimization Based Full Body Control for the Atlas Robot](http://www.cs.cmu.edu/~sfeng/sfew_hum14.pdf)
 * [3D Walking Based on Online Optimization](http://www.cs.cmu.edu/~sfeng/sf_humanoids13.pdf)
 * [Darpa Robotics Challenge Rules](http://www.theroboticschallenge.org/files/20140624DRC_Finals_Rules_Release_1_DISTAR_3.pdf)
+* [Tight Coupling between Manipulation and Perception using SLAM](http://users.wpi.edu/~bpwiselybabu/iros_workshop_bpwiselybabu.pdf)
 * Complete Approach Paper - Please visit the lab
 
 ##Additional Reading Background
